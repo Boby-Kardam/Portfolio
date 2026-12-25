@@ -8,7 +8,11 @@ function Contact() {
         <div className="contact-text">
           <h2>Contact <span className='span'>Me</span></h2>
           <h4>Let's Work Together</h4>
-          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione eaque totam neque quidem voluptatem, suscipit inventore dignissimos quaerat nam aliquid ipsam assumenda quos! Autem adipisci veniam modi, atque quaerat quos!</p>
+          <p>I am a passionate Full Stack Web Developer with knowledge of React.js,
+  JavaScript, HTML, CSS, and modern web technologies. I am always excited
+  to work on new projects, learn new skills, and create user-friendly web
+  applications. Feel free to contact me for job opportunities, collaborations,
+  or any exciting projects.</p>
           
           <ul className="contact-list">
             <li><i className='bx bxs-send' style={{color: '#00eeff'}}></i>bobykardam90@gmail.com</li>
