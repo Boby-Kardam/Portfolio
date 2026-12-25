@@ -49,7 +49,7 @@ function Projects() {
                 <div className="layer">
                   <h5>Weather App</h5>
                   <p>Real-time weather app built with JavaScript. Shows temperature, humidity, and forecasts using API data. Clean UI, responsive design. Try it now! 🌦️</p>
-                  <a href="https://github.com/Boby-Kardam/Weather-App" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Weather-App/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
