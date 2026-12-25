@@ -16,7 +16,7 @@ function Projects() {
                 <div className="layer">
                   <h5>My Portfolio</h5>
                   <p>Creative web developer crafting stunning, responsive websites. Passionate about clean code & user-friendly design. Let's build something amazing together!</p>
-                  <a href="https://github.com/Boby-Kardam/Portfolio" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
@@ -27,7 +27,7 @@ function Projects() {
                 <div className="layer">
                   <h5>Student Registration Form</h5>
                   <p>A dynamic Student Registration System built with JavaScript. Securely stores student data with form validation. Easy to use & fully responsive!</p>
-                  <a href="https://github.com/Boby-Kardam/Student-Registration-Form" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Student-Registration-Form/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
@@ -60,13 +60,13 @@ function Projects() {
                 <div className="layer">
                   <h5>Avengers Gallary</h5>
                   <p>Avengers Gallery: A JavaScript-powered tribute showcasing Earth's Mightiest Heroes with interactive filters and smooth animations. Explore now!</p>
-                  <a href="https://github.com/Boby-Kardam/Avengers" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Avengers/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
               </div>
 
-              <div className="row">
+                <div className="row">
                 <img src="https://img.freepik.com/free-photo/pile-3d-play-button-logos_1379-880.jpg?ga=GA1.1.1078950495.1726315559&semt=ais_hybrid&w=740" alt="Youtube" />
                 <div className="layer">
                   <h5>YouTube Clone</h5>
@@ -82,7 +82,7 @@ function Projects() {
                 <div className="layer">
                   <h5>Credex E-Commerce Website</h5>
                   <p>Sell software effortlessly with our JavaScript platform! Secure payments, user-friendly dashboard, and seamless integrations. Boost your digital sales today!</p>
-                  <a href="https://github.com/Boby-Kardam/Credex---Software-Sell-App" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Credex---Software-Sell-App/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
@@ -93,7 +93,7 @@ function Projects() {
                 <div className="layer">
                   <h5>Shoppyglobe E-Commerce Website</h5>
                   <p>Build a sleek e-commerce app with JavaScript! Features cart, payments, product filters & responsive design. Modern UI with React/Node.js.</p>
-                  <a href="https://github.com/Boby-Kardam/shoppyglobe-E-Commerce-Website" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/shoppyglobe-E-Commerce-Website/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
