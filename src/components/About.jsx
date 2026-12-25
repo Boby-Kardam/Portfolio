@@ -34,7 +34,7 @@ function About() {
           <br />
           <br />
           <a
-            href="https://github.com/Boby-Kardam/"
+            href="#Services.jsx"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-box"
