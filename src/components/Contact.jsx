@@ -16,7 +16,7 @@ function Contact() {
           
           <ul className="contact-list">
             <li><i className='bx bxs-send' style={{color: '#00eeff'}}></i>bobykardam90@gmail.com</li>
-            <li><i className='bx bxs-phone'></i>0123456789</li>
+            <li><i className='bx bxs-phone'></i>6398856908</li>
           </ul>
           
           <div className="contact-icons">
