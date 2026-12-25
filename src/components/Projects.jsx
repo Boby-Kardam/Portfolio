@@ -38,7 +38,7 @@ function Projects() {
                 <div className="layer">
                   <h5>Tic Tac Toe Game</h5>
                   <p>Classic Tic-Tac-Toe game built with JavaScript! Play vs AI or a friend. Responsive, intuitive, and fun. Try it now! ❌⭕</p>
-                  <a href="https://github.com/Boby-Kardam/Tic-Tac-Toe-Game" target="_blank" rel="noopener noreferrer">
+                  <a href="https://boby-kardam.github.io/Tic-Tac-Toe-Game/" target="_blank" rel="noopener noreferrer">
                     <i className='bx bx-link-external' style={{ color: "black" }}></i>
                   </a>
                 </div>
