@@ -34,7 +34,7 @@ function About() {
           <br />
           <br />
           <a
-            href="#about"
+            href="#services"
             //target="_blank"
             rel="noopener noreferrer"
             className="btn-box"
